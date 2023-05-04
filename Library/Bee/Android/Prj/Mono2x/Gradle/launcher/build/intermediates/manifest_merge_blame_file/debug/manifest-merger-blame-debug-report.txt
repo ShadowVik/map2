@@ -83,112 +83,149 @@
 44-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:15:5-76
 44-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:15:22-73
 45
-46    <application
-46-->C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:3-83
-47        android:debuggable="true"
-48        android:extractNativeLibs="true"
-48-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:18-50
-49        android:icon="@mipmap/app_icon"
-49-->C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:49-80
-50        android:label="@string/app_name" >
-50-->C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:16-48
-51        <meta-data
-51-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:35:9-37:33
-52            android:name="unity.splash-mode"
-52-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:36:13-45
-53            android:value="0" />
-53-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:37:13-30
-54        <meta-data
-54-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:38:9-40:36
-55            android:name="unity.splash-enable"
-55-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:39:13-47
-56            android:value="True" />
-56-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:40:13-33
-57        <meta-data
-57-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:41:9-43:36
-58            android:name="unity.launch-fullscreen"
-58-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:42:13-51
-59            android:value="True" />
-59-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:43:13-33
-60        <meta-data
-60-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:44:9-46:37
-61            android:name="unity.allow-resizable-window"
-61-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:13-56
-62            android:value="False" />
-62-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:46:13-34
+46    <uses-feature
+46-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:12:2-82
+47        android:name="android.hardware.camera"
+47-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:12:16-54
+48        android:required="false" />
+48-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:12:55-79
+49    <uses-feature
+49-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:13:2-88
+50        android:name="android.hardware.camera.front"
+50-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:13:16-60
+51        android:required="false" />
+51-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:13:61-85
+52
+53    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+53-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:14:2-98
+53-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:14:19-74
+54    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+54-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:15:2-99
+54-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:15:19-75
+55    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+55-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:16:2-94
+55-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:16:19-70
+56    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+56-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:17:2-93
+56-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:17:19-69
+57
+58    <application
+58-->C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:3-83
+59        android:debuggable="true"
+60        android:extractNativeLibs="true"
+60-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:18-50
+61        android:icon="@mipmap/app_icon"
+61-->C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:49-80
+62        android:label="@string/app_name" >
+62-->C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:16-48
 63        <meta-data
-63-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:47:9-49:50
-64            android:name="notch.config"
-64-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:48:13-40
-65            android:value="portrait|landscape" />
-65-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:49:13-47
+63-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:35:9-37:33
+64            android:name="unity.splash-mode"
+64-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:36:13-45
+65            android:value="0" />
+65-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:37:13-30
 66        <meta-data
-66-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:50:9-52:36
-67            android:name="unity.auto-report-fully-drawn"
-67-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:51:13-57
-68            android:value="true" />
-68-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:13-33
-69
-70        <activity
-70-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:54:9-75:20
-71            android:name="com.unity3d.player.UnityPlayerActivity"
-71-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:55:13-66
-72            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
-72-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:56:13-194
-73            android:exported="true"
-73-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:57:13-36
-74            android:hardwareAccelerated="false"
-74-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:58:13-48
-75            android:launchMode="singleTask"
-75-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:13-44
-76            android:resizeableActivity="false"
-76-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:60:13-47
-77            android:screenOrientation="fullUser"
-77-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:13-49
-78            android:theme="@style/UnityThemeSelector" >
-78-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:62:13-54
-79            <intent-filter>
-79-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:63:13-67:29
-80                <category android:name="android.intent.category.LAUNCHER" />
-80-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:17-77
-80-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:27-74
+66-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:38:9-40:36
+67            android:name="unity.splash-enable"
+67-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:39:13-47
+68            android:value="True" />
+68-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:40:13-33
+69        <meta-data
+69-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:41:9-43:36
+70            android:name="unity.launch-fullscreen"
+70-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:42:13-51
+71            android:value="True" />
+71-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:43:13-33
+72        <meta-data
+72-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:44:9-46:37
+73            android:name="unity.allow-resizable-window"
+73-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:13-56
+74            android:value="False" />
+74-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:46:13-34
+75        <meta-data
+75-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:47:9-49:50
+76            android:name="notch.config"
+76-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:48:13-40
+77            android:value="portrait|landscape" />
+77-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:49:13-47
+78        <meta-data
+78-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:50:9-52:36
+79            android:name="unity.auto-report-fully-drawn"
+79-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:51:13-57
+80            android:value="true" />
+80-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:13-33
 81
-82                <action android:name="android.intent.action.MAIN" />
-82-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:17-69
-82-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:25-66
-83            </intent-filter>
-84
-85            <meta-data
-85-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:69:13-71:40
-86                android:name="unityplayer.UnityActivity"
-86-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:70:17-57
-87                android:value="true" />
-87-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:71:17-37
-88            <meta-data
-88-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:72:13-74:40
-89                android:name="notch_support"
-89-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:73:17-45
-90                android:value="true" />
-90-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:74:17-37
-91        </activity>
-92
-93        <provider
-93-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:19:9-23:39
-94            android:name="com.mapbox.android.telemetry.provider.MapboxTelemetryInitProvider"
-94-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:20:13-93
-95            android:authorities="com.DefaultCompany.map2.mapboxtelemetryinitprovider"
-95-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:21:13-79
-96            android:exported="false"
-96-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:22:13-37
-97            android:initOrder="100" />
-97-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:23:13-36
-98
-99        <service
-99-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:25:9-27:72
-100            android:name="com.mapbox.android.telemetry.crash.CrashReporterJobIntentService"
-100-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:26:13-92
-101            android:permission="android.permission.BIND_JOB_SERVICE" />
-101-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:27:13-69
-102    </application>
-103
-104</manifest>
+82        <activity
+82-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:54:9-75:20
+83            android:name="com.unity3d.player.UnityPlayerActivity"
+83-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:55:13-66
+84            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+84-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:56:13-194
+85            android:exported="true"
+85-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:57:13-36
+86            android:hardwareAccelerated="false"
+86-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:58:13-48
+87            android:launchMode="singleTask"
+87-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:13-44
+88            android:resizeableActivity="false"
+88-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:60:13-47
+89            android:screenOrientation="fullUser"
+89-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:13-49
+90            android:theme="@style/UnityThemeSelector" >
+90-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:62:13-54
+91            <intent-filter>
+91-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:63:13-67:29
+92                <category android:name="android.intent.category.LAUNCHER" />
+92-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:17-77
+92-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:27-74
+93
+94                <action android:name="android.intent.action.MAIN" />
+94-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:17-69
+94-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:25-66
+95            </intent-filter>
+96
+97            <meta-data
+97-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:69:13-71:40
+98                android:name="unityplayer.UnityActivity"
+98-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:70:17-57
+99                android:value="true" />
+99-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:71:17-37
+100            <meta-data
+100-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:72:13-74:40
+101                android:name="notch_support"
+101-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:73:17-45
+102                android:value="true" />
+102-->[:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:74:17-37
+103        </activity>
+104
+105        <provider
+105-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:19:9-23:39
+106            android:name="com.mapbox.android.telemetry.provider.MapboxTelemetryInitProvider"
+106-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:20:13-93
+107            android:authorities="com.DefaultCompany.map2.mapboxtelemetryinitprovider"
+107-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:21:13-79
+108            android:exported="false"
+108-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:22:13-37
+109            android:initOrder="100" />
+109-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:23:13-36
+110
+111        <service
+111-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:25:9-27:72
+112            android:name="com.mapbox.android.telemetry.crash.CrashReporterJobIntentService"
+112-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:26:13-92
+113            android:permission="android.permission.BIND_JOB_SERVICE" />
+113-->[:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:27:13-69
+114
+115        <provider
+115-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:4:3-8:42
+116            android:name="com.yasirkula.unity.NativeCameraContentProvider"
+116-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:5:5-67
+117            android:authorities="com.DefaultCompany.map2.NativeCameraContentProvider"
+117-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:6:5-71
+118            android:exported="false"
+118-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:7:5-29
+119            android:grantUriPermissions="true" />
+119-->[:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:8:5-39
+120    </application>
+121
+122</manifest>

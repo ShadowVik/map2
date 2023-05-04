@@ -18,17 +18,37 @@ ScriptsOnlyBuild:
     - ScriptablePalette
     Assembly-CSharp.dll:
     - CameraController
+    - CameraControllerScript
+    - FogOfWarController
+    - LoginManager
     - MapController
+    - Mapbox.Examples.DragableDirectionWaypoint
     - Mapbox.Unity.Map.AbstractMap
     - Mapbox.Unity.Map.MapVisualizer
+    - Mapbox.Unity.MeshGeneration.Modifiers.LoftModifier
     - Mapbox.Unity.Utilities.Runnable
+    - MapboxOverlayController
     - NearbyParksUI
+    - OneTimeDirectionsFactory
+    - PlayFabController
+    - PlayFabLogin
+    - PlayerNameManager
+    PlayFab:
+    - PlayFabSharedSettings
+    PlayFab.dll:
+    - PlayFabSharedSettings
+    PlayFabEditorExtensions.dll:
+    - PlayFab.PfEditor.PlayFabEditor
+    - PlayFab.PfEditor.PlayFabEditorPrefsSO
     Unity.InputSystem.dll:
+    - UnityEngine.InputSystem.InputActionAsset
+    - UnityEngine.InputSystem.InputActionReference
     - UnityEngine.InputSystem.InputSettings
     - UnityEngine.InputSystem.InputSystemObject
+    - UnityEngine.InputSystem.OnScreen.OnScreenButton
     - UnityEngine.InputSystem.RemoteInputPlayerConnection
+    - UnityEngine.InputSystem.UI.InputSystemUIInputModule
     Unity.Mobile.AndroidLogcat.Editor.dll:
-    - Unity.Android.Logcat.AndroidLogcatConsoleWindow
     - Unity.Android.Logcat.AndroidLogcatManager
     Unity.Rider.Editor.dll:
     - Packages.Rider.Editor.UnitTesting.CallbackData
@@ -43,8 +63,6 @@ ScriptsOnlyBuild:
     - TMPro.TMP_SpriteAsset
     - TMPro.TMP_StyleSheet
     - TMPro.TextMeshProUGUI
-    Unity.Timeline.Editor.dll:
-    - TimelineProjectSettings
     Unity.XR.Management.Editor.dll:
     - UnityEditor.XR.Management.XRGeneralSettingsPerBuildTarget
     Unity.XR.OpenXR.Editor.dll:
@@ -84,14 +102,16 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.VerticalLayoutGroup
     UnityEngine.UI.dll:
     - UnityEngine.EventSystems.EventSystem
-    - UnityEngine.EventSystems.StandaloneInputModule
     - UnityEngine.UI.Button
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.GraphicRaycaster
+    - UnityEngine.UI.HorizontalLayoutGroup
     - UnityEngine.UI.Image
     - UnityEngine.UI.Mask
+    - UnityEngine.UI.RawImage
     - UnityEngine.UI.ScrollRect
     - UnityEngine.UI.Scrollbar
+    - UnityEngine.UI.VerticalLayoutGroup
   serializedClasses:
     Assembly-CSharp:
     - Mapbox.Unity.Map.CameraBoundsTileProviderOptions
@@ -123,6 +143,13 @@ ScriptsOnlyBuild:
     - Mapbox.Unity.Map.VectorLayerProperties
     - Mapbox.Unity.MeshGeneration.Data.AtlasEntity
     - Mapbox.Unity.MeshGeneration.Modifiers.FeatureBundle
+    - Mapbox.Utils.Vector2d
+    Unity.InputSystem:
+    - UnityEngine.InputSystem.InputAction
+    - UnityEngine.InputSystem.InputActionMap
+    - UnityEngine.InputSystem.InputBinding
+    - UnityEngine.InputSystem.InputControlScheme
+    - UnityEngine.InputSystem.InputControlScheme/DeviceRequirement
     Unity.TextMeshPro:
     - TMPro.FaceInfo_Legacy
     - TMPro.FontAssetCreationSettings
@@ -141,7 +168,9 @@ ScriptsOnlyBuild:
     Unity.XR.OpenXR.Features.MetaQuestSupport:
     - UnityEngine.XR.OpenXR.Features.MetaQuestSupport.MetaQuestFeature/TargetDevice
     UnityEngine.CoreModule:
+    - UnityEngine.Events.ArgumentCache
     - UnityEngine.Events.PersistentCallGroup
+    - UnityEngine.Events.PersistentListenerMode
     - UnityEngine.RectOffset
     UnityEngine.TextCoreFontEngineModule:
     - UnityEngine.TextCore.FaceInfo
@@ -158,7 +187,13 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.ScrollRect/ScrollRectEvent
     - UnityEngine.UI.Scrollbar/ScrollEvent
     - UnityEngine.UI.SpriteState
-  methodsToPreserve: []
+  methodsToPreserve:
+  - assembly: Assembly-CSharp
+    fullTypeName: LoginManager
+    methodName: LoginButtonClicked
+  - assembly: Assembly-CSharp
+    fullTypeName: CameraControllerScript
+    methodName: OpenCamera
   sceneClasses:
     Assets/Scenes/SampleScene.unity:
     - Class: 1
@@ -200,85 +235,115 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 1602}
+      Script: {instanceID: 1670}
     - Class: 114
-      Script: {instanceID: 1604}
+      Script: {instanceID: 1672}
     - Class: 114
-      Script: {instanceID: 1608}
+      Script: {instanceID: 1676}
     - Class: 114
-      Script: {instanceID: 1610}
+      Script: {instanceID: 1678}
     - Class: 114
-      Script: {instanceID: 1612}
+      Script: {instanceID: 1680}
     - Class: 114
-      Script: {instanceID: 1674}
+      Script: {instanceID: 1732}
     - Class: 114
-      Script: {instanceID: 1842}
+      Script: {instanceID: 1890}
     - Class: 114
-      Script: {instanceID: 1988}
+      Script: {instanceID: 2028}
     - Class: 114
-      Script: {instanceID: 2484}
+      Script: {instanceID: 2506}
     - Class: 114
-      Script: {instanceID: 2512}
+      Script: {instanceID: 2520}
     - Class: 114
-      Script: {instanceID: 2834}
+      Script: {instanceID: 2706}
     - Class: 114
-      Script: {instanceID: 2880}
+      Script: {instanceID: 2820}
     - Class: 114
-      Script: {instanceID: 3138}
+      Script: {instanceID: 2836}
     - Class: 114
-      Script: {instanceID: 3222}
+      Script: {instanceID: 2840}
     - Class: 114
-      Script: {instanceID: 3420}
+      Script: {instanceID: 2878}
     - Class: 114
-      Script: {instanceID: 3806}
+      Script: {instanceID: 3068}
     - Class: 114
-      Script: {instanceID: 3920}
+      Script: {instanceID: 3116}
     - Class: 114
-      Script: {instanceID: 4376}
+      Script: {instanceID: 3194}
     - Class: 114
-      Script: {instanceID: 4858}
+      Script: {instanceID: 3380}
     - Class: 114
-      Script: {instanceID: 4954}
+      Script: {instanceID: 3676}
     - Class: 114
-      Script: {instanceID: 5326}
+      Script: {instanceID: 3756}
     - Class: 114
-      Script: {instanceID: 5712}
+      Script: {instanceID: 3854}
     - Class: 114
-      Script: {instanceID: 6636}
+      Script: {instanceID: 4270}
     - Class: 114
-      Script: {instanceID: 6766}
+      Script: {instanceID: 4414}
+    - Class: 114
+      Script: {instanceID: 4612}
+    - Class: 114
+      Script: {instanceID: 4618}
+    - Class: 114
+      Script: {instanceID: 4724}
+    - Class: 114
+      Script: {instanceID: 4818}
+    - Class: 114
+      Script: {instanceID: 4896}
+    - Class: 114
+      Script: {instanceID: 5162}
+    - Class: 114
+      Script: {instanceID: 5506}
+    - Class: 114
+      Script: {instanceID: 6368}
+    - Class: 114
+      Script: {instanceID: 6480}
+    - Class: 114
+      Script: {instanceID: 6634}
+    - Class: 114
+      Script: {instanceID: 6826}
     - Class: 114
       Script: {instanceID: 6934}
     - Class: 114
-      Script: {instanceID: 7138}
+      Script: {instanceID: 7058}
     - Class: 114
-      Script: {instanceID: 7140}
+      Script: {instanceID: 7420}
     - Class: 114
-      Script: {instanceID: 7258}
+      Script: {instanceID: 7486}
     - Class: 114
-      Script: {instanceID: 7402}
+      Script: {instanceID: 7696}
     - Class: 114
-      Script: {instanceID: 7798}
+      Script: {instanceID: 7888}
     - Class: 114
-      Script: {instanceID: 8084}
+      Script: {instanceID: 8026}
     - Class: 114
-      Script: {instanceID: 8280}
+      Script: {instanceID: 8302}
     - Class: 114
-      Script: {instanceID: 8294}
+      Script: {instanceID: 8402}
     - Class: 114
-      Script: {instanceID: 8942}
+      Script: {instanceID: 8470}
     - Class: 114
-      Script: {instanceID: 9120}
+      Script: {instanceID: 8636}
     - Class: 114
-      Script: {instanceID: 9794}
+      Script: {instanceID: 9334}
     - Class: 114
-      Script: {instanceID: 9916}
+      Script: {instanceID: 9364}
     - Class: 114
-      Script: {instanceID: 30232}
+      Script: {instanceID: 10346}
     - Class: 114
-      Script: {instanceID: 30794}
+      Script: {instanceID: 27654}
     - Class: 114
-      Script: {instanceID: 31510}
+      Script: {instanceID: 30812}
+    - Class: 114
+      Script: {instanceID: 32942}
+    - Class: 114
+      Script: {instanceID: 40432}
+    - Class: 114
+      Script: {instanceID: 46934}
+    - Class: 114
+      Script: {instanceID: 46938}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -450,6 +515,12 @@ ScriptsOnlyBuild:
     className: FeatureBehaviour
   - hash:
       serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: PlayFab
+    namespaceName: PlayFab.Internal
+    className: PlayFabHttp
+  - hash:
+      serializedVersion: 2
       Hash: 43a6649174465e98a863955c5038594d
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Modifiers
@@ -570,16 +641,34 @@ ScriptsOnlyBuild:
     className: LocationArrayEditorLocationProvider
   - hash:
       serializedVersion: 2
+      Hash: 9eb50ef4bbcd2afb6d5bcb79efc98d14
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: OneTimeDirectionsFactory
+  - hash:
+      serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Examples
     className: PoiMarkerHelper
   - hash:
       serializedVersion: 2
+      Hash: ce2e274058dd5afc34158a4ea8b174e3
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MapboxOverlayController
+  - hash:
+      serializedVersion: 2
       Hash: f24922c42d37632d1ac08e9c6779e73e
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Examples
     className: LabelTextSetter
+  - hash:
+      serializedVersion: 2
+      Hash: d0bd827ba60d14b9a1ce18d2bfb75bdf
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: DeleteUsers
   - hash:
       serializedVersion: 2
       Hash: e499267b4f3f1e7123f0fec379af74b2
@@ -636,16 +725,16 @@ ScriptsOnlyBuild:
     className: UnityOnCollisionEnterMessageListener
   - hash:
       serializedVersion: 2
-      Hash: 751e5bae2a317288c2ab58d66687092b
-    assemblyName: Unity.VisualScripting.Core
-    namespaceName: Unity.VisualScripting
-    className: UnityMessageListener
-  - hash:
-      serializedVersion: 2
       Hash: 343eb16413baca420a44c288c967144d
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.Utilities.DebugTools
     className: SceneData
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityMessageListener
   - hash:
       serializedVersion: 2
       Hash: cad861bf8930b78c5a65a8881736ecce
@@ -703,6 +792,12 @@ ScriptsOnlyBuild:
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Unity.VisualScripting.Core
+    namespaceName: Unity.VisualScripting
+    className: UnityOnInputFieldEndEditMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: UnityEngine.TestRunner
     namespaceName: UnityEngine.TestTools.TestRunner.Callbacks
     className: TestResultRendererCallback
@@ -712,12 +807,6 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: BlinkLight
-  - hash:
-      serializedVersion: 2
-      Hash: 751e5bae2a317288c2ab58d66687092b
-    assemblyName: Unity.VisualScripting.Core
-    namespaceName: Unity.VisualScripting
-    className: UnityOnInputFieldEndEditMessageListener
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
@@ -846,6 +935,12 @@ ScriptsOnlyBuild:
     className: UnityOnSelectMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 8dd51d5fa2235ae88c7051b6007d7cee
+    assemblyName: Assembly-CSharp
+    namespaceName: Factories1
+    className: Route
+  - hash:
+      serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: UnityEngine.TestRunner
     namespaceName: UnityEngine.TestTools.TestRunner.Callbacks
@@ -918,6 +1013,12 @@ ScriptsOnlyBuild:
     className: SpawnOnGlobeExample
   - hash:
       serializedVersion: 2
+      Hash: 0a622587ce091e266521524c90423cbe
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: FogOfWarController
+  - hash:
+      serializedVersion: 2
       Hash: 564e3353668a8439b243a60cf9926d84
     assemblyName: Unity.XR.Management
     namespaceName: UnityEngine.XR.Management
@@ -954,22 +1055,28 @@ ScriptsOnlyBuild:
     className: ScriptGraphAsset
   - hash:
       serializedVersion: 2
+      Hash: ad669a07fcf00fd8880842ab87b6adba
+    assemblyName: PlayFab
+    namespaceName: 
+    className: PlayFabSharedSettings
+  - hash:
+      serializedVersion: 2
       Hash: a856a28584401499ab597024ac5d7d99
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem
     className: InputActionAsset
   - hash:
       serializedVersion: 2
-      Hash: 0286ed84936a6e3c4dba049ae21a7b1c
-    assemblyName: Unity.Timeline
-    namespaceName: UnityEngine.Timeline
-    className: ActivationTrack
-  - hash:
-      serializedVersion: 2
       Hash: b15b045d024d9a283db90e0e40e5f327
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Examples
     className: ChangeShadowDistance
+  - hash:
+      serializedVersion: 2
+      Hash: 0286ed84936a6e3c4dba049ae21a7b1c
+    assemblyName: Unity.Timeline
+    namespaceName: UnityEngine.Timeline
+    className: ActivationTrack
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
@@ -1024,6 +1131,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.Editor
     className: InputDebuggerWindow
+  - hash:
+      serializedVersion: 2
+      Hash: a9bdbec7cc8705de89f7c262d2afd40c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: LoginManager
   - hash:
       serializedVersion: 2
       Hash: f57598a0eddcf6a8e9f524db4cf84f60
@@ -1302,16 +1415,16 @@ ScriptsOnlyBuild:
     className: MergedModifierStack
   - hash:
       serializedVersion: 2
-      Hash: 7ca0373c14509d92bb202984dcae2ae0
-    assemblyName: Assembly-CSharp
-    namespaceName: Mapbox.Examples
-    className: DragableDirectionWaypoint
-  - hash:
-      serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: GlobalMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: 7ca0373c14509d92bb202984dcae2ae0
+    assemblyName: Assembly-CSharp
+    namespaceName: Mapbox.Examples
+    className: DragableDirectionWaypoint
   - hash:
       serializedVersion: 2
       Hash: 892b5093967522535ba980d28ce42084
@@ -1494,6 +1607,12 @@ ScriptsOnlyBuild:
     className: ConformanceAutomationFeature
   - hash:
       serializedVersion: 2
+      Hash: d8e1c82890804b8d16a2473a7adb1310
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CloudController
+  - hash:
+      serializedVersion: 2
       Hash: 4b844526cd9f6557583ba306a13e6ae9
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Modifiers
@@ -1528,6 +1647,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Modifiers
     className: ColliderModifier
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PlayFabLogin
   - hash:
       serializedVersion: 2
       Hash: 3959748dfe434297e37b19650fd73710
@@ -1620,6 +1745,12 @@ ScriptsOnlyBuild:
     className: GameObjectModifier
   - hash:
       serializedVersion: 2
+      Hash: 49c58374af43ce3ee7a9c9795c883a7f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MapController
+  - hash:
+      serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.EnhancedTouch
@@ -1669,21 +1800,27 @@ ScriptsOnlyBuild:
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
-    assemblyName: Unity.InputSystem
-    namespaceName: UnityEngine.InputSystem.Editor
-    className: InputActionAssetEditor
-  - hash:
-      serializedVersion: 2
-      Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.XR.OpenXR
     namespaceName: UnityEngine.XR.OpenXR
     className: OpenXRLoaderNoPreInit
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Unity.InputSystem
+    namespaceName: UnityEngine.InputSystem.Editor
+    className: InputActionAssetEditor
   - hash:
       serializedVersion: 2
       Hash: 0223aec4a786d4ffe1bac74b49058303
     assemblyName: Unity.InputSystem
     namespaceName: 
     className: DownloadableSample
+  - hash:
+      serializedVersion: 2
+      Hash: 8e99f37d517aaf797952c2e5b9694997
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: CameraController
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
@@ -2172,6 +2309,12 @@ ScriptsOnlyBuild:
     className: DeviceLocationProviderAndroidNative
   - hash:
       serializedVersion: 2
+      Hash: 85174fec2da1fa36460e30e646595dde
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: NearbyParksUI
+  - hash:
+      serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -2190,22 +2333,34 @@ ScriptsOnlyBuild:
     className: ImageDataFetcher
   - hash:
       serializedVersion: 2
-      Hash: 9f9b2fa283fe17d180703a95d218cbf9
+      Hash: 13af1b3fb4cdbc50ae1df4415bfa107c
     assemblyName: Assembly-CSharp
     namespaceName: 
-    className: MapController
+    className: PlayerNameManager
   - hash:
       serializedVersion: 2
-      Hash: a78eb3f832d0c3c156cb417d7362cd6c
+      Hash: 123813a03c3c5b1fe8f18fd262fe0654
     assemblyName: Assembly-CSharp
     namespaceName: 
-    className: CameraController
+    className: PlayFabController
   - hash:
       serializedVersion: 2
-      Hash: 9231a852dc2165bfa5f97968d7f4ec9f
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: NativeCamera.Runtime
+    namespaceName: NativeCameraNamespace
+    className: NCCallbackHelper
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: NativeCamera.Runtime
+    namespaceName: NativeCameraNamespace
+    className: NCCameraCallbackiOS
+  - hash:
+      serializedVersion: 2
+      Hash: 6d0217eb14ebd44d38b8f210e780aaa5
     assemblyName: Assembly-CSharp
     namespaceName: 
-    className: NearbyParksUI
+    className: CameraControllerScript
   platform: 13
   scenePathNames:
   - Assets/Scenes/SampleScene.unity

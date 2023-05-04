@@ -5,17 +5,18 @@ INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\s
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
 MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-78:12
+MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:17:1-27:12
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:2:1-30:12
+MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:2:1-14:12
+MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [:support-v4-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\aa42ce2fdf469c5423e4ae0126fe6206\transformed\support-v4-25.1.0\AndroidManifest.xml:17:1-27:12
 MERGED from [:support-core-ui-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\603dacf114d95a74f7c7a5c1b4090f19\transformed\support-core-ui-25.1.0\AndroidManifest.xml:17:1-27:12
 MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:2:1-18:12
 MERGED from [:appcompat-v7-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\050ac0ac44d8dc07d0356dfc1dedc1e6\transformed\appcompat-v7-25.1.0\AndroidManifest.xml:17:1-27:12
+MERGED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:2:1-18:12
 MERGED from [:support-media-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\3a807aad484733b3a7e4628d89936cc5\transformed\support-media-compat-25.1.0\AndroidManifest.xml:17:1-27:12
-MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:17:1-27:12
 MERGED from [:support-core-utils-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\95601ee3a54fc49bf9a3ddb0ccefc025\transformed\support-core-utils-25.1.0\AndroidManifest.xml:17:1-27:12
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:17:1-25:12
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:2:1-30:12
-MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:2:1-14:12
-MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:17:1-24:12
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
@@ -41,24 +42,26 @@ application
 ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:3-83
 MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:5-76:19
 MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:5-76:19
+MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:25:5-20
+MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:25:5-20
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:18:5-28:19
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:18:5-28:19
+MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:22:5-20
+MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:22:5-20
 MERGED from [:support-v4-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\aa42ce2fdf469c5423e4ae0126fe6206\transformed\support-v4-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-v4-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\aa42ce2fdf469c5423e4ae0126fe6206\transformed\support-v4-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-core-ui-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\603dacf114d95a74f7c7a5c1b4090f19\transformed\support-core-ui-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-core-ui-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\603dacf114d95a74f7c7a5c1b4090f19\transformed\support-core-ui-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:appcompat-v7-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\050ac0ac44d8dc07d0356dfc1dedc1e6\transformed\appcompat-v7-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:appcompat-v7-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\050ac0ac44d8dc07d0356dfc1dedc1e6\transformed\appcompat-v7-25.1.0\AndroidManifest.xml:25:5-20
+MERGED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:3:2-9:16
+MERGED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:3:2-9:16
 MERGED from [:support-media-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\3a807aad484733b3a7e4628d89936cc5\transformed\support-media-compat-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-media-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\3a807aad484733b3a7e4628d89936cc5\transformed\support-media-compat-25.1.0\AndroidManifest.xml:25:5-20
-MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:25:5-20
-MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-core-utils-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\95601ee3a54fc49bf9a3ddb0ccefc025\transformed\support-core-utils-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-core-utils-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\95601ee3a54fc49bf9a3ddb0ccefc025\transformed\support-core-utils-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:23:5-20
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:23:5-20
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:18:5-28:19
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:18:5-28:19
-MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:22:5-20
-MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:22:5-20
 	android:extractNativeLibs
 		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:18-50
 	android:label
@@ -83,6 +86,14 @@ INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\s
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:6:5-8:41
 MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:6:5-8:41
+MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:21:5-23:58
+MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:21:5-23:58
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:7:5-9:41
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:7:5-9:41
+MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:7:5-9:41
+MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:7:5-9:41
+MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:20:5-44
+MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:20:5-44
 MERGED from [:support-v4-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\aa42ce2fdf469c5423e4ae0126fe6206\transformed\support-v4-25.1.0\AndroidManifest.xml:21:5-23:54
 MERGED from [:support-v4-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\aa42ce2fdf469c5423e4ae0126fe6206\transformed\support-v4-25.1.0\AndroidManifest.xml:21:5-23:54
 MERGED from [:support-core-ui-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\603dacf114d95a74f7c7a5c1b4090f19\transformed\support-core-ui-25.1.0\AndroidManifest.xml:21:5-23:58
@@ -91,24 +102,18 @@ MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\trans
 MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:7:5-9:41
 MERGED from [:appcompat-v7-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\050ac0ac44d8dc07d0356dfc1dedc1e6\transformed\appcompat-v7-25.1.0\AndroidManifest.xml:21:5-23:78
 MERGED from [:appcompat-v7-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\050ac0ac44d8dc07d0356dfc1dedc1e6\transformed\appcompat-v7-25.1.0\AndroidManifest.xml:21:5-23:78
+MERGED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:11:2-43
+MERGED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:11:2-43
 MERGED from [:support-media-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\3a807aad484733b3a7e4628d89936cc5\transformed\support-media-compat-25.1.0\AndroidManifest.xml:21:5-23:63
 MERGED from [:support-media-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\3a807aad484733b3a7e4628d89936cc5\transformed\support-media-compat-25.1.0\AndroidManifest.xml:21:5-23:63
-MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:21:5-23:58
-MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:21:5-23:58
 MERGED from [:support-core-utils-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\95601ee3a54fc49bf9a3ddb0ccefc025\transformed\support-core-utils-25.1.0\AndroidManifest.xml:21:5-23:61
 MERGED from [:support-core-utils-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\95601ee3a54fc49bf9a3ddb0ccefc025\transformed\support-core-utils-25.1.0\AndroidManifest.xml:21:5-23:61
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:21:5-43
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:21:5-43
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:7:5-9:41
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:7:5-9:41
-MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:7:5-9:41
-MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:7:5-9:41
-MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:20:5-44
-MERGED from [:animated-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f202784ed69d99a73eb39409667a8301\transformed\animated-vector-drawable-25.1.0\AndroidManifest.xml:20:5-44
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 	tools:overrideLibrary
-		ADDED from [:support-v4-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\aa42ce2fdf469c5423e4ae0126fe6206\transformed\support-v4-25.1.0\AndroidManifest.xml:23:9-51
+		ADDED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:23:9-55
 	android:targetSdkVersion
 		INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 		ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
@@ -116,6 +121,7 @@ INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\s
 	android:minSdkVersion
 		INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 		ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
+		MERGED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 		INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 uses-permission#android.permission.INTERNET
 ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:5-67
@@ -125,12 +131,12 @@ MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms
 		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:22-64
 uses-permission#android.permission.ACCESS_FINE_LOCATION
 ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:5-79
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:13:5-79
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:13:5-79
 MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:11:5-79
 MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:11:5-79
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
 	android:name
 		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:22-76
 uses-permission#android.permission.ACCESS_COARSE_LOCATION
@@ -287,3 +293,49 @@ ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-
 		ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:27:13-69
 	android:name
 		ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:26:13-92
+provider#com.yasirkula.unity.NativeCameraContentProvider
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:4:3-8:42
+	android:grantUriPermissions
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:8:5-39
+	android:authorities
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:6:5-71
+	android:exported
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:7:5-29
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:5:5-67
+uses-feature#android.hardware.camera
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:12:2-82
+	android:required
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:12:55-79
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:12:16-54
+uses-feature#android.hardware.camera.front
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:13:2-88
+	android:required
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:13:61-85
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:13:16-60
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:14:2-98
+	tools:node
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:14:75-95
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:14:19-74
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:15:2-99
+	tools:node
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:15:76-96
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:15:19-75
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:16:2-94
+	tools:node
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:16:71-91
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:16:19-70
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:17:2-93
+	tools:node
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:17:70-90
+	android:name
+		ADDED from [:NativeCamera:] C:\Users\Vik\.gradle\caches\transforms-3\278acf3bbe749cec247e9f1e1829321d\transformed\NativeCamera\AndroidManifest.xml:17:19-69

@@ -6,13 +6,22 @@ EditorUserSettings:
   serializedVersion: 4
   m_ConfigSettings:
     RecentlyUsedSceneGuid-0:
-      value: 575402055d075e5a5a565f7411260b4440154973287a206175284e32b3b36169
-      flags: 0
-    RecentlyUsedSceneGuid-1:
       value: 5703525004545e5808590d744077594140161c2f7f797f667b7a1b67b4e3313a
       flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 575402055d075e5a5a565f7411260b4440154973287a206175284e32b3b36169
+      flags: 0
     RecentlyUsedSceneGuid-2:
+      value: 53505650540751595f57582716720f44174f1a2b292b7e657e281c6bb4e56561
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 555304545d000c095557597248710844144e1e297c2971672f7f1b6be0b8366a
+      flags: 0
+    RecentlyUsedSceneGuid-4:
       value: 5a5757560101590a5d0c0e24427b5d44434e4c7a7b7a23677f2b4565b7b5353a
+      flags: 0
+    UnityRemoteDevice:
+      value: 225f4d46245b0d4902070862342649191512
       flags: 0
     vcSharedLogLevel:
       value: 0d5e400f0650
