@@ -392,7 +392,6 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.2.15f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.2.15f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 "Assets/CloudController.cs"
-"Assets/Examples/S3Example.cs"
 "Assets/FogOfWarController.cs"
 "Assets/Mapbox/Core/cheap-ruler-cs/CheapRuler.cs"
 "Assets/Mapbox/Core/mapbox-sdk-cs/Directions/DirectionResource.cs"
@@ -763,14 +762,18 @@
 "Assets/Route.cs"
 "Assets/Scripts/AWS.cs"
 "Assets/Scripts/CameraController.cs"
-"Assets/Scripts/CameraControllerScript.cs"
 "Assets/Scripts/DeleteUser.cs"
+"Assets/Scripts/DestroyChildrenOnClick.cs"
+"Assets/Scripts/ImageDisplay.cs"
 "Assets/Scripts/LoginManager.cs"
 "Assets/Scripts/NearbyParksUI.cs"
 "Assets/Scripts/OneTimeDirectionsFactory.cs"
+"Assets/Scripts/PhotoCameraScript.cs"
 "Assets/Scripts/PlayerNameManager.cs"
 "Assets/Scripts/PlayFabController.cs"
 "Assets/Scripts/PlayFabLogin.cs"
+"Assets/Scripts/S3Example.cs"
+"Assets/Scripts/S3Manager.cs"
 -langversion:9.0
 
 /deterministic

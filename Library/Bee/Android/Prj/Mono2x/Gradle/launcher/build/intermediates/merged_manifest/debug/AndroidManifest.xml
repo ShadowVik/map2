@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.DefaultCompany.map2"
+    package="com.DefaultCompany.map3"
     android:installLocation="preferExternal"
     android:versionCode="1"
     android:versionName="0.1" >
 
     <uses-sdk
-        android:minSdkVersion="24"
+        android:minSdkVersion="25"
         android:targetSdkVersion="32" />
 
     <supports-screens
@@ -17,6 +17,11 @@
         android:xlargeScreens="true" />
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="com.amazonaws.unity.permission.C2D_MESSAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
@@ -38,9 +43,12 @@
         android:required="false" />
     <uses-feature
         android:name="android.hardware.touchscreen.multitouch.distinct"
-        android:required="false" /> <!-- Required for CrashReporterJobIntentService on API levels below 25 -->
-    <uses-permission android:name="android.permission.WAKE_LOCK" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+        android:required="false" />
+
+    <permission
+        android:name="com.amazonaws.unity.permission.C2D_MESSAGE"
+        android:protectionLevel="signature" />
+
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 
     <uses-feature
@@ -59,7 +67,8 @@
         android:debuggable="true"
         android:extractNativeLibs="true"
         android:icon="@mipmap/app_icon"
-        android:label="@string/app_name" >
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.NoTitleBar" >
         <meta-data
             android:name="unity.splash-mode"
             android:value="0" />
@@ -84,12 +93,13 @@
             android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
             android:exported="true"
             android:hardwareAccelerated="false"
+            android:label="@string/app_name"
             android:launchMode="singleTask"
             android:resizeableActivity="false"
-            android:screenOrientation="fullUser"
-            android:theme="@style/UnityThemeSelector" >
+            android:screenOrientation="fullUser" >
             <intent-filter>
                 <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
 
                 <action android:name="android.intent.action.MAIN" />
             </intent-filter>
@@ -98,13 +108,16 @@
                 android:name="unityplayer.UnityActivity"
                 android:value="true" />
             <meta-data
+                android:name="unityplayer.ForwardNativeEventsToDalvik"
+                android:value="false" />
+            <meta-data
                 android:name="notch_support"
                 android:value="true" />
         </activity>
 
         <provider
             android:name="com.mapbox.android.telemetry.provider.MapboxTelemetryInitProvider"
-            android:authorities="com.DefaultCompany.map2.mapboxtelemetryinitprovider"
+            android:authorities="com.DefaultCompany.map3.mapboxtelemetryinitprovider"
             android:exported="false"
             android:initOrder="100" />
 
@@ -114,7 +127,7 @@
 
         <provider
             android:name="com.yasirkula.unity.NativeCameraContentProvider"
-            android:authorities="com.DefaultCompany.map2.NativeCameraContentProvider"
+            android:authorities="com.DefaultCompany.map3.NativeCameraContentProvider"
             android:exported="false"
             android:grantUriPermissions="true" />
     </application>

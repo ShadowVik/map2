@@ -1,4 +1,4 @@
-Using template 'C:/Program Files/Unity/Hub/Editor/2022.2.15f1/Editor/Data/PlaybackEngines/AndroidPlayer\Apk\UnityManifest.xml'
+Using template 'Assets/Plugins/Android\AndroidManifest.xml'
 
 android.hardware.vulkan.version was added because:
 	One of the graphics devices was Vulkan
@@ -15,11 +15,17 @@ android.permission.INTERNET was added because:
 		Unity.InputSystem-FeaturesChecked.txt
 		PlayFab-FeaturesChecked.txt
 		Unity.XR.OpenXR.Features.RuntimeDebugger-FeaturesChecked.txt
+		AWSSDK.Core-FeaturesChecked.txt
+	UnityEngine.WWW was present in:
+		AWSSDK.Core-FeaturesChecked.txt
 	UnityEngine.Networking.UnityWebRequest was present in:
 		Assembly-CSharp-FeaturesChecked.txt
 		NativeCamera.Runtime-FeaturesChecked.txt
 		PlayFab-FeaturesChecked.txt
 	Development player
+android.permission.ACCESS_NETWORK_STATE was added because:
+	UnityEngine.Application::get_internetReachability was present in:
+		AWSSDK.Core-FeaturesChecked.txt
 Location related settings were added because:
 	UnityEngine.Input::get_location was present in:
 		Assembly-CSharp-FeaturesChecked.txt

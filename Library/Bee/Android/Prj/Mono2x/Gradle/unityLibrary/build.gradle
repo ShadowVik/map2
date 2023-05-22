@@ -30,7 +30,7 @@ android {
     }
 
     defaultConfig {
-        minSdkVersion 24
+        minSdkVersion 25
         targetSdkVersion 32
         ndk {
             abiFilters 'armeabi-v7a'

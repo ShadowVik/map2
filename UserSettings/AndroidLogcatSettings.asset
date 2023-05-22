@@ -1,41 +1,47 @@
 {
     "m_SelectedDeviceId": "2d517a51",
     "m_SelectedPackage": {
-        "deviceId": "",
-        "name": "",
-        "processId": 0,
+        "deviceId": "2d517a51",
+        "name": "com.DefaultCompany.map3",
+        "processId": 10392,
         "exited": false
     },
     "m_SelectedPriority": 0,
     "m_KnownPackagesForSerialization": [
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map2",
-            "processId": 21333,
+            "name": "com.miui.home",
+            "processId": 6654,
+            "exited": false
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map3",
+            "processId": 2819,
             "exited": true
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map2",
-            "processId": 23259,
+            "name": "com.DefaultCompany.map3",
+            "processId": 4080,
             "exited": true
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map2",
-            "processId": 25656,
+            "name": "com.DefaultCompany.map3",
+            "processId": 9484,
             "exited": true
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map2",
-            "processId": 26431,
+            "name": "com.DefaultCompany.map3",
+            "processId": 10029,
             "exited": true
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map2",
-            "processId": 19177,
+            "name": "com.DefaultCompany.map3",
+            "processId": 10392,
             "exited": false
         }
     ],

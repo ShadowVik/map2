@@ -17,9 +17,11 @@ ScriptsOnlyBuild:
     - Mapbox.Unity.Utilities.DebugTools.ScenesList
     - ScriptablePalette
     Assembly-CSharp.dll:
+    - AWSSDK.Examples.S3Example
     - CameraController
-    - CameraControllerScript
+    - DestroyChildrenOnClick
     - FogOfWarController
+    - ImageDisplay
     - LoginManager
     - MapController
     - Mapbox.Examples.DragableDirectionWaypoint
@@ -30,6 +32,7 @@ ScriptsOnlyBuild:
     - MapboxOverlayController
     - NearbyParksUI
     - OneTimeDirectionsFactory
+    - PhotoCameraScript
     - PlayFabController
     - PlayFabLogin
     - PlayerNameManager
@@ -49,6 +52,7 @@ ScriptsOnlyBuild:
     - UnityEngine.InputSystem.RemoteInputPlayerConnection
     - UnityEngine.InputSystem.UI.InputSystemUIInputModule
     Unity.Mobile.AndroidLogcat.Editor.dll:
+    - Unity.Android.Logcat.AndroidLogcatConsoleWindow
     - Unity.Android.Logcat.AndroidLogcatManager
     Unity.Rider.Editor.dll:
     - Packages.Rider.Editor.UnitTesting.CallbackData
@@ -105,12 +109,15 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.Button
     - UnityEngine.UI.CanvasScaler
     - UnityEngine.UI.GraphicRaycaster
+    - UnityEngine.UI.GridLayoutGroup
     - UnityEngine.UI.HorizontalLayoutGroup
     - UnityEngine.UI.Image
+    - UnityEngine.UI.LayoutElement
     - UnityEngine.UI.Mask
     - UnityEngine.UI.RawImage
     - UnityEngine.UI.ScrollRect
     - UnityEngine.UI.Scrollbar
+    - UnityEngine.UI.Text
     - UnityEngine.UI.VerticalLayoutGroup
   serializedClasses:
     Assembly-CSharp:
@@ -192,8 +199,14 @@ ScriptsOnlyBuild:
     fullTypeName: LoginManager
     methodName: LoginButtonClicked
   - assembly: Assembly-CSharp
-    fullTypeName: CameraControllerScript
+    fullTypeName: PhotoCameraScript
     methodName: OpenCamera
+  - assembly: Assembly-CSharp
+    fullTypeName: PhotoCameraScript
+    methodName: ClosePhoto
+  - assembly: Assembly-CSharp
+    fullTypeName: PhotoCameraScript
+    methodName: SavePhoto
   sceneClasses:
     Assets/Scenes/SampleScene.unity:
     - Class: 1
@@ -235,115 +248,121 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 1670}
-    - Class: 114
-      Script: {instanceID: 1672}
-    - Class: 114
-      Script: {instanceID: 1676}
-    - Class: 114
       Script: {instanceID: 1678}
     - Class: 114
       Script: {instanceID: 1680}
     - Class: 114
-      Script: {instanceID: 1732}
+      Script: {instanceID: 1684}
     - Class: 114
-      Script: {instanceID: 1890}
+      Script: {instanceID: 1686}
     - Class: 114
-      Script: {instanceID: 2028}
+      Script: {instanceID: 1688}
     - Class: 114
-      Script: {instanceID: 2506}
+      Script: {instanceID: 1690}
     - Class: 114
-      Script: {instanceID: 2520}
+      Script: {instanceID: 1898}
     - Class: 114
-      Script: {instanceID: 2706}
+      Script: {instanceID: 2036}
     - Class: 114
-      Script: {instanceID: 2820}
+      Script: {instanceID: 2518}
     - Class: 114
-      Script: {instanceID: 2836}
+      Script: {instanceID: 2532}
     - Class: 114
-      Script: {instanceID: 2840}
+      Script: {instanceID: 2720}
     - Class: 114
-      Script: {instanceID: 2878}
+      Script: {instanceID: 2834}
     - Class: 114
-      Script: {instanceID: 3068}
+      Script: {instanceID: 2850}
     - Class: 114
-      Script: {instanceID: 3116}
+      Script: {instanceID: 2854}
     - Class: 114
-      Script: {instanceID: 3194}
+      Script: {instanceID: 2858}
     - Class: 114
-      Script: {instanceID: 3380}
+      Script: {instanceID: 2894}
     - Class: 114
-      Script: {instanceID: 3676}
+      Script: {instanceID: 3038}
     - Class: 114
-      Script: {instanceID: 3756}
+      Script: {instanceID: 3086}
     - Class: 114
-      Script: {instanceID: 3854}
+      Script: {instanceID: 3134}
     - Class: 114
-      Script: {instanceID: 4270}
+      Script: {instanceID: 3212}
     - Class: 114
-      Script: {instanceID: 4414}
+      Script: {instanceID: 3398}
     - Class: 114
-      Script: {instanceID: 4612}
+      Script: {instanceID: 3694}
     - Class: 114
-      Script: {instanceID: 4618}
+      Script: {instanceID: 3774}
     - Class: 114
-      Script: {instanceID: 4724}
+      Script: {instanceID: 3872}
     - Class: 114
-      Script: {instanceID: 4818}
+      Script: {instanceID: 4290}
     - Class: 114
-      Script: {instanceID: 4896}
+      Script: {instanceID: 4434}
     - Class: 114
-      Script: {instanceID: 5162}
+      Script: {instanceID: 4632}
     - Class: 114
-      Script: {instanceID: 5506}
+      Script: {instanceID: 4638}
     - Class: 114
-      Script: {instanceID: 6368}
+      Script: {instanceID: 4642}
     - Class: 114
-      Script: {instanceID: 6480}
+      Script: {instanceID: 4746}
     - Class: 114
-      Script: {instanceID: 6634}
+      Script: {instanceID: 4846}
     - Class: 114
-      Script: {instanceID: 6826}
+      Script: {instanceID: 4924}
     - Class: 114
-      Script: {instanceID: 6934}
+      Script: {instanceID: 5192}
     - Class: 114
-      Script: {instanceID: 7058}
+      Script: {instanceID: 5538}
     - Class: 114
-      Script: {instanceID: 7420}
+      Script: {instanceID: 6054}
     - Class: 114
-      Script: {instanceID: 7486}
+      Script: {instanceID: 6406}
     - Class: 114
-      Script: {instanceID: 7696}
+      Script: {instanceID: 6520}
     - Class: 114
-      Script: {instanceID: 7888}
+      Script: {instanceID: 6674}
     - Class: 114
-      Script: {instanceID: 8026}
+      Script: {instanceID: 6868}
     - Class: 114
-      Script: {instanceID: 8302}
+      Script: {instanceID: 6954}
     - Class: 114
-      Script: {instanceID: 8402}
+      Script: {instanceID: 6978}
     - Class: 114
-      Script: {instanceID: 8470}
+      Script: {instanceID: 7102}
     - Class: 114
-      Script: {instanceID: 8636}
+      Script: {instanceID: 7464}
     - Class: 114
-      Script: {instanceID: 9334}
+      Script: {instanceID: 7530}
     - Class: 114
-      Script: {instanceID: 9364}
+      Script: {instanceID: 7740}
     - Class: 114
-      Script: {instanceID: 10346}
+      Script: {instanceID: 7932}
     - Class: 114
-      Script: {instanceID: 27654}
+      Script: {instanceID: 8072}
     - Class: 114
-      Script: {instanceID: 30812}
+      Script: {instanceID: 8350}
     - Class: 114
-      Script: {instanceID: 32942}
+      Script: {instanceID: 8450}
     - Class: 114
-      Script: {instanceID: 40432}
+      Script: {instanceID: 8518}
     - Class: 114
-      Script: {instanceID: 46934}
+      Script: {instanceID: 8684}
     - Class: 114
-      Script: {instanceID: 46938}
+      Script: {instanceID: 8986}
+    - Class: 114
+      Script: {instanceID: 9388}
+    - Class: 114
+      Script: {instanceID: 9418}
+    - Class: 114
+      Script: {instanceID: 10400}
+    - Class: 114
+      Script: {instanceID: 10462}
+    - Class: 114
+      Script: {instanceID: 30822}
+    - Class: 114
+      Script: {instanceID: 30826}
     - Class: 115
       Script: {instanceID: 0}
     - Class: 128
@@ -395,6 +414,12 @@ ScriptsOnlyBuild:
     className: Text
   - hash:
       serializedVersion: 2
+      Hash: 16c8cbd24a32f9d6625615e0e9098073
+    assemblyName: UnityEngine.UI
+    namespaceName: UnityEngine.UI
+    className: Image
+  - hash:
+      serializedVersion: 2
       Hash: 94f8303fca6ba25383fc62595e324b7b
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
@@ -411,12 +436,6 @@ ScriptsOnlyBuild:
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UIElements
     className: PanelRaycaster
-  - hash:
-      serializedVersion: 2
-      Hash: 16c8cbd24a32f9d6625615e0e9098073
-    assemblyName: UnityEngine.UI
-    namespaceName: UnityEngine.UI
-    className: Image
   - hash:
       serializedVersion: 2
       Hash: 6f2331a347cdef798b8d617132d4c491
@@ -659,6 +678,12 @@ ScriptsOnlyBuild:
     className: MapboxOverlayController
   - hash:
       serializedVersion: 2
+      Hash: 123813a03c3c5b1fe8f18fd262fe0654
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PlayFabController
+  - hash:
+      serializedVersion: 2
       Hash: f24922c42d37632d1ac08e9c6779e73e
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Examples
@@ -687,6 +712,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Interfaces
     className: VectorLayerVisualizer
+  - hash:
+      serializedVersion: 2
+      Hash: 7d68c2621d5e594568fb351956fd774f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: DestroyChildrenOnClick
   - hash:
       serializedVersion: 2
       Hash: 413ad89259b92c1311e1eadab48550b5
@@ -1067,6 +1098,12 @@ ScriptsOnlyBuild:
     className: InputActionAsset
   - hash:
       serializedVersion: 2
+      Hash: 13af1b3fb4cdbc50ae1df4415bfa107c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PlayerNameManager
+  - hash:
+      serializedVersion: 2
       Hash: b15b045d024d9a283db90e0e40e5f327
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Examples
@@ -1095,6 +1132,18 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Data
     className: AtlasInfo
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: AWSSDK.Core.dll
+    namespaceName: Amazon
+    className: UnityInitializer
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: AWSSDK.Core.dll
+    namespaceName: Amazon.Runtime.Internal
+    className: UnityMainThreadDispatcher
   - hash:
       serializedVersion: 2
       Hash: 751e5bae2a317288c2ab58d66687092b
@@ -1409,6 +1458,12 @@ ScriptsOnlyBuild:
     className: Toggle
   - hash:
       serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: NativeCamera.Runtime
+    namespaceName: NativeCameraNamespace
+    className: NCCallbackHelper
+  - hash:
+      serializedVersion: 2
       Hash: 5bfe467160a7ec0126c7729f5ade8fb0
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Modifiers
@@ -1517,6 +1572,12 @@ ScriptsOnlyBuild:
     className: PanelEventHandler
   - hash:
       serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: NativeCamera.Runtime
+    namespaceName: NativeCameraNamespace
+    className: NCCameraCallbackiOS
+  - hash:
+      serializedVersion: 2
       Hash: bc79d3e8f1384a8652c5b5974ed63a3d
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Factories
@@ -1551,6 +1612,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.Map.TileProviders
     className: QuadTreeTileProvider
+  - hash:
+      serializedVersion: 2
+      Hash: ee5aa6823924bbf17779754e4b12e107
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ImageDisplay
   - hash:
       serializedVersion: 2
       Hash: fce1904189e628ecbe6c331bfc82dffe
@@ -1811,6 +1878,12 @@ ScriptsOnlyBuild:
     className: InputActionAssetEditor
   - hash:
       serializedVersion: 2
+      Hash: 05d4eb2bbef73b74d44ead46b8aef03d
+    assemblyName: Assembly-CSharp
+    namespaceName: AWSSDK.Examples
+    className: S3Manager
+  - hash:
+      serializedVersion: 2
       Hash: 0223aec4a786d4ffe1bac74b49058303
     assemblyName: Unity.InputSystem
     namespaceName: 
@@ -2003,6 +2076,12 @@ ScriptsOnlyBuild:
     className: UnityOnSubmitMessageListener
   - hash:
       serializedVersion: 2
+      Hash: ca9f72146b81da7304c28852932a386c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: PhotoCameraScript
+  - hash:
+      serializedVersion: 2
       Hash: f20555c8ffe8d845e3dfc8ea2b857cc9
     assemblyName: Assembly-CSharp
     namespaceName: Mapbox.Unity.MeshGeneration.Modifiers
@@ -2091,6 +2170,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
     className: ControlTrack
+  - hash:
+      serializedVersion: 2
+      Hash: 751e5bae2a317288c2ab58d66687092b
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: AWS
   - hash:
       serializedVersion: 2
       Hash: bd13d7191a2587a524c249e9495f2bcc
@@ -2309,7 +2394,7 @@ ScriptsOnlyBuild:
     className: DeviceLocationProviderAndroidNative
   - hash:
       serializedVersion: 2
-      Hash: 85174fec2da1fa36460e30e646595dde
+      Hash: 6ebe373752d444e54fe27f1c9acaf78a
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: NearbyParksUI
@@ -2333,34 +2418,10 @@ ScriptsOnlyBuild:
     className: ImageDataFetcher
   - hash:
       serializedVersion: 2
-      Hash: 13af1b3fb4cdbc50ae1df4415bfa107c
+      Hash: 31c8dc42f14f50d0a18ef7cc5e45d86f
     assemblyName: Assembly-CSharp
-    namespaceName: 
-    className: PlayerNameManager
-  - hash:
-      serializedVersion: 2
-      Hash: 123813a03c3c5b1fe8f18fd262fe0654
-    assemblyName: Assembly-CSharp
-    namespaceName: 
-    className: PlayFabController
-  - hash:
-      serializedVersion: 2
-      Hash: 751e5bae2a317288c2ab58d66687092b
-    assemblyName: NativeCamera.Runtime
-    namespaceName: NativeCameraNamespace
-    className: NCCallbackHelper
-  - hash:
-      serializedVersion: 2
-      Hash: 751e5bae2a317288c2ab58d66687092b
-    assemblyName: NativeCamera.Runtime
-    namespaceName: NativeCameraNamespace
-    className: NCCameraCallbackiOS
-  - hash:
-      serializedVersion: 2
-      Hash: 6d0217eb14ebd44d38b8f210e780aaa5
-    assemblyName: Assembly-CSharp
-    namespaceName: 
-    className: CameraControllerScript
+    namespaceName: AWSSDK.Examples
+    className: S3Example
   platform: 13
   scenePathNames:
   - Assets/Scenes/SampleScene.unity

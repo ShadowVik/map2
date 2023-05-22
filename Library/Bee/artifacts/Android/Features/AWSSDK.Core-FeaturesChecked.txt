@@ -1,0 +1,3 @@
+UnityEngine.Network
+UnityEngine.WWW
+UnityEngine.Application::get_internetReachability

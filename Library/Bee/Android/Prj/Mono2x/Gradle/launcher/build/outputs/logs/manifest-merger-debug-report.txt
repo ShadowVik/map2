@@ -4,7 +4,7 @@ ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:1-5:12
-MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-78:12
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-105:12
 MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:17:1-27:12
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:2:1-30:12
 MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:2:1-14:12
@@ -40,8 +40,8 @@ INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\s
 		ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:2:151-191
 application
 ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:3-83
-MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:5-76:19
-MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:5-76:19
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:5-103:19
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:5-103:19
 MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:25:5-20
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:18:5-28:19
@@ -63,13 +63,19 @@ MERGED from [:support-core-utils-25.1.0:] C:\Users\Vik\.gradle\caches\transforms
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:23:5-20
 MERGED from [:support-vector-drawable-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\f957a8544d0e8c081128fdf658ec8758\transformed\support-vector-drawable-25.1.0\AndroidManifest.xml:23:5-20
 	android:extractNativeLibs
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:18-50
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:54:9-41
 	android:label
 		ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:16-48
+	android:debuggable
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:53:9-34
 	android:icon
 		ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:3:49-80
+	android:theme
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:57:9-56
 supports-screens
 ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:4:3-163
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:5-50:40
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:5-50:40
 	android:largeScreens
 		ADDED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml:4:78-105
 	android:smallScreens
@@ -84,8 +90,8 @@ uses-sdk
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
-MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:6:5-8:41
-MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:6:5-8:41
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:8:5-10:41
+MERGED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:8:5-10:41
 MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:21:5-23:58
 MERGED from [:support-compat-25.1.0:] C:\Users\Vik\.gradle\caches\transforms-3\1c3881ffcbbc7b9686015904be14499f\transformed\support-compat-25.1.0\AndroidManifest.xml:21:5-23:58
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:7:5-9:41
@@ -124,155 +130,183 @@ INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\s
 		MERGED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 		INJECTED from C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\AndroidManifest.xml
 uses-permission#android.permission.INTERNET
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:5-67
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:5-67
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:16:5-67
 MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:16:5-67
 	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:10:22-64
-uses-permission#android.permission.ACCESS_FINE_LOCATION
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:5-79
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:13:5-79
-MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:13:5-79
-MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:11:5-79
-MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:11:5-79
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:22-64
+uses-permission#android.permission.GET_ACCOUNTS
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:13:5-71
 	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:11:22-76
-uses-permission#android.permission.ACCESS_COARSE_LOCATION
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:5-81
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:12:5-81
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:12:5-81
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:12:22-78
-uses-feature#0x00030000
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:5-54
-	android:glEsVersion
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:19-51
-uses-feature#android.hardware.vulkan.version
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:5-17:36
-	android:required
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:17:9-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:16:9-55
-uses-feature#android.hardware.location.gps
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:18:5-20:36
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:14:5-16:35
-MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:14:5-16:35
-	android:required
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:20:9-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:19:9-53
-uses-feature#android.hardware.location
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:21:5-23:36
-	android:required
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:23:9-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:22:9-49
-uses-feature#android.hardware.touchscreen
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:24:5-26:36
-	android:required
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:26:9-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:25:9-52
-uses-feature#android.hardware.touchscreen.multitouch
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:27:5-29:36
-	android:required
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:29:9-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:28:9-63
-uses-feature#android.hardware.touchscreen.multitouch.distinct
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:30:5-32:36
-	android:required
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:32:9-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:31:9-72
-meta-data#unity.splash-mode
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:35:9-37:33
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:37:13-30
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:36:13-45
-meta-data#unity.splash-enable
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:38:9-40:36
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:40:13-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:39:13-47
-meta-data#unity.launch-fullscreen
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:41:9-43:36
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:43:13-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:42:13-51
-meta-data#unity.allow-resizable-window
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:44:9-46:37
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:46:13-34
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:45:13-56
-meta-data#notch.config
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:47:9-49:50
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:49:13-47
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:48:13-40
-meta-data#unity.auto-report-fully-drawn
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:50:9-52:36
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:52:13-33
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:51:13-57
-activity#com.unity3d.player.UnityPlayerActivity
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:54:9-75:20
-	android:screenOrientation
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:13-49
-	android:launchMode
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:13-44
-	android:hardwareAccelerated
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:58:13-48
-	android:exported
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:57:13-36
-	android:resizeableActivity
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:60:13-47
-	android:configChanges
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:56:13-194
-	android:theme
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:62:13-54
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:55:13-66
-intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:63:13-67:29
-category#android.intent.category.LAUNCHER
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:17-77
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:27-74
-action#android.intent.action.MAIN
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:17-69
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:25-66
-meta-data#unityplayer.UnityActivity
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:69:13-71:40
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:71:17-37
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:70:17-57
-meta-data#notch_support
-ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:72:13-74:40
-	android:value
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:74:17-37
-	android:name
-		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:73:17-45
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:13:22-68
 uses-permission#android.permission.WAKE_LOCK
-ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:12:5-68
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:5-68
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:12:5-68
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:12:5-68
 	android:name
-		ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:12:22-65
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:14:22-65
+uses-permission#com.amazonaws.unity.permission.C2D_MESSAGE
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:5-82
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:15:22-79
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:14:5-79
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:17:5-79
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:14:5-79
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:14:5-79
 MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:12:5-79
 MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:12:5-79
 	android:name
-		ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:14:22-76
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:17:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:18:5-79
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:13:5-79
+MERGED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:13:5-79
+MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:11:5-79
+MERGED from [:libcore-release:] C:\Users\Vik\.gradle\caches\transforms-3\ba3105613266ba19e30996e1a154e394\transformed\libcore-release\AndroidManifest.xml:11:5-79
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:11:5-79
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:18:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:19:5-81
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:12:5-81
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:12:5-81
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:19:22-78
+uses-feature#0x00030000
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:21:5-54
+	android:glEsVersion
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:21:19-51
+uses-feature#android.hardware.vulkan.version
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:22:5-24:36
+	android:required
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:24:9-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:23:9-55
+uses-feature#android.hardware.location.gps
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:25:5-27:36
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:14:5-16:35
+MERGED from [:com.mapbox.android.unity-debug:] C:\Users\Vik\.gradle\caches\transforms-3\699a3256454408769febe63b53cb6555\transformed\com.mapbox.android.unity-debug\AndroidManifest.xml:14:5-16:35
+	android:required
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:27:9-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:26:9-53
+uses-feature#android.hardware.location
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:29:9-49
+uses-feature#android.hardware.touchscreen
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:31:5-33:36
+	android:required
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:33:9-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:32:9-52
+uses-feature#android.hardware.touchscreen.multitouch
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:34:5-36:36
+	android:required
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:36:9-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:35:9-63
+uses-feature#android.hardware.touchscreen.multitouch.distinct
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:37:5-39:36
+	android:required
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:39:9-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:38:9-72
+permission#com.amazonaws.unity.permission.C2D_MESSAGE
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:41:5-43:47
+	android:protectionLevel
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:43:9-44
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:42:9-66
+meta-data#unity.splash-mode
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:58:9-60:33
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:60:13-30
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:59:13-45
+meta-data#unity.splash-enable
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:61:9-63:36
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:63:13-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:62:13-47
+meta-data#unity.launch-fullscreen
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:64:9-66:36
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:66:13-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:65:13-51
+meta-data#unity.allow-resizable-window
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:67:9-69:37
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:69:13-34
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:68:13-56
+meta-data#notch.config
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:70:9-72:50
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:72:13-47
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:71:13-40
+meta-data#unity.auto-report-fully-drawn
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:73:9-75:36
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:75:13-33
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:74:13-57
+activity#com.unity3d.player.UnityPlayerActivity
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:77:9-102:20
+	android:screenOrientation
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:85:13-49
+	android:label
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:82:13-45
+	android:launchMode
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:83:13-44
+	android:hardwareAccelerated
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:81:13-48
+	android:exported
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:80:13-36
+	android:resizeableActivity
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:84:13-47
+	android:configChanges
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:79:13-194
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:78:13-66
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER+category:name:android.intent.category.LEANBACK_LAUNCHER
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:86:13-91:29
+category#android.intent.category.LAUNCHER
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:87:17-77
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:87:27-74
+category#android.intent.category.LEANBACK_LAUNCHER
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:88:17-86
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:88:27-83
+action#android.intent.action.MAIN
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:90:17-69
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:90:25-66
+meta-data#unityplayer.UnityActivity
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:93:13-95:40
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:95:17-37
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:94:17-57
+meta-data#unityplayer.ForwardNativeEventsToDalvik
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:96:13-98:41
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:98:17-38
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:97:17-71
+meta-data#notch_support
+ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:99:13-101:40
+	android:value
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:101:17-37
+	android:name
+		ADDED from [:unityLibrary] C:\Users\Vik\map2\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\merged_manifest\debug\AndroidManifest.xml:100:17-45
 uses-permission#android.permission.ACCESS_WIFI_STATE
 ADDED from [:libtelemetry-full-release:] C:\Users\Vik\.gradle\caches\transforms-3\1c3e342db35a2458a537644e573997fa\transformed\libtelemetry-full-release\AndroidManifest.xml:15:5-76
 	android:name
