@@ -11,6 +11,14 @@ using Mapbox.Unity;
 using Mapbox.Json;
 using TMPro;
 using Factories1;
+using System.Security.Cryptography.X509Certificates;
+using Mapbox.Directions;
+using Mapbox.Unity;
+using Mapbox.Unity.Utilities;
+using Mapbox.Platform;
+using UnityEditor.Search;
+using Unity.VisualScripting;
+using System;
 
 public class NearbyParksUI : MonoBehaviour
 {
@@ -19,6 +27,9 @@ public class NearbyParksUI : MonoBehaviour
 
     [SerializeField]
     private Transform _userLocationMarker;
+
+    [SerializeField]
+    private Transform _parkLocationMarker;
 
     [SerializeField]
     private Button _showParksButton;
@@ -56,6 +67,13 @@ public class NearbyParksUI : MonoBehaviour
 
     [SerializeField]
     private GameObject Destination;
+
+
+    private double distance;
+    private double duration;
+
+    private bool functionFinished = true;
+    private Dictionary<string, Tuple<double, double>> distanceAndDuration = new Dictionary<string, Tuple<double, double>>();
 
 
     private void Start()
@@ -117,42 +135,129 @@ public class NearbyParksUI : MonoBehaviour
         }
     }
 
+    void Query(Transform userLocation, Transform destinationLocation, string placeName, Action callback)
+    {
+        var wp = new Vector2d[2];
+        wp[0] = userLocation.GetGeoPosition(_map.CenterMercator, _map.WorldRelativeScale);
+        wp[1] = destinationLocation.GetGeoPosition(_map.CenterMercator, _map.WorldRelativeScale);
+
+        var _directionResource = new DirectionResource(wp, RoutingProfile.Walking);
+        _directionResource.Steps = true;
+
+        // Add alternatives parameter to request alternative routes
+        _directionResource.Alternatives = false;
+
+        _directions.Query(_directionResource, (DirectionsResponse response) => HandleDirectionsResponse(response, placeName, callback));
+    }
+
+    void HandleDirectionsResponse(DirectionsResponse response, string placeName, Action callback)
+    {
+        foreach (var route in response.Routes)
+        {
+            distance = route.Distance;
+            duration = route.Duration;
+
+            Debug.Log("NEW Walking Distance: " + distance + " meters");
+            Debug.Log("NEEW Walking Time: " + duration + " seconds");
+
+            // Add the values to the dictionary
+            distanceAndDuration[placeName] = new Tuple<double, double>(distance, duration);
+        }
+        functionFinished = true;
+
+        // Call the callback function once the data is processed
+        callback?.Invoke();
+    }
+
+
     private void UpdateParkList(ForwardGeocodeResponse geocode)
     {
-        ClearParkList();
-
-        Vector2d userLocation = _map.WorldToGeoPosition(_userLocationMarker.position);
-
-        foreach (var feature in geocode.Features)
+        if (functionFinished)
         {
-            Vector2d parkCoordinates = new Vector2d(feature.Center.x, feature.Center.y);
-            double distanceInMeters = Vector2d.Distance(userLocation, parkCoordinates) * 1000;
-            if (distanceInMeters <= _searchRadius) // Convert _searchRadius to meters
+            functionFinished = false;
+            Vector2d userLocation1 = new Vector2d(45.41667, 23.36667);
+            /*Vector3 parkLocation3D = _map.GeoToWorldPosition(geocode.Features[0].Center);
+            Transform myTransform = Destination.transform;
+            // Modify the position of the game object
+            myTransform.position = parkLocation3D;
+            Query(_userLocationMarker, myTransform);*/
+            ClearParkList();
+
+            Vector2d userLocation = _map.WorldToGeoPosition(_userLocationMarker.position);
+
+            foreach (var feature in geocode.Features)
             {
-                var parkItem = Instantiate(_parkListPrefab, _parkListContent);
-                parkItem.SetActive(true);
+                /*Directions directions = MapboxAccess.Instance.Directions;
+                MapboxDirections.Directions.DirectionsRequest directionsRequest = new DirectionsRequest
+                {
+                    Coordinates = new List<Vector2d>
+                    {
+                        startLocation,
+                        endLocation
+                    },
+                    Profile = "walking" // Set the travel mode to "walking"
+                };*/
 
-                var parkName = parkItem.transform.Find("ParkName").GetComponent<TextMeshProUGUI>();
-                var parkDistance = parkItem.transform.Find("ParkDistance").GetComponent<TextMeshProUGUI>();
-                var parkTime = parkItem.transform.Find("ParkTime").GetComponent<TextMeshProUGUI>();
-                var parkButton = parkItem.GetComponent<Button>(); // Get the Button component
+                //var dist = Mapbox.Directions.Route.Distance{userLocation, parkCoordinates; };
+                //var distance = feature.routes[0].distance;
 
-                //idk
-                string placeName = feature.PlaceName;
-                string[] tokens = placeName.Split(',');
-                string placeNameWithoutCountry = tokens[0].Trim();
+                Vector3 parkLocation3D = _map.GeoToWorldPosition(feature.Center);
+                Transform myTransform = _parkLocationMarker.transform;
+                // Modify the position of the game object
+                myTransform.position = parkLocation3D;
+                Query(_userLocationMarker, myTransform, feature.PlaceName, () =>
+                {
 
-                parkName.text = placeNameWithoutCountry;
+                    Vector2d parkCoordinates = new Vector2d(feature.Center.x, feature.Center.y);
+                    double distanceInMeters = Vector2d.Distance(userLocation, parkCoordinates) * 1000;
+                    Debug.Log(_userLocationMarker);
+                    Debug.Log(myTransform);
+                    Debug.Log("DISTANCE");
+                    Debug.Log(distance);
+                    Debug.Log(userLocation);
+                    Debug.Log(parkCoordinates);
+                    if (distanceInMeters <= _searchRadius) // Convert _searchRadius to meters
+                    {
+                        var parkItem = Instantiate(_parkListPrefab, _parkListContent);
+                        parkItem.SetActive(true);
 
-                double distanceInKilometers = distanceInMeters / 1000.0;
-                parkDistance.text = $"{distanceInKilometers:0.00} km";
+                        var parkName = parkItem.transform.Find("ParkName").GetComponent<TextMeshProUGUI>();
+                        var parkDistance = parkItem.transform.Find("ParkDistance").GetComponent<TextMeshProUGUI>();
+                        var parkTime = parkItem.transform.Find("ParkTime").GetComponent<TextMeshProUGUI>();
+                        var parkButton = parkItem.GetComponent<Button>(); // Get the Button component
 
-                double walkingSpeed = 5.0; // Assume average walking speed of 5 km/h
-                double timeInHours = distanceInKilometers / walkingSpeed;
-                int timeInMinutes = Mathf.RoundToInt((float)(timeInHours * 60.0));
-                parkTime.text = $"{timeInMinutes} min";
+                        parkName.alignment = TextAlignmentOptions.Left;
+                        parkDistance.alignment = TextAlignmentOptions.Left;
+                        parkTime.alignment = TextAlignmentOptions.Left;
 
-                parkButton.onClick.AddListener(() => OnParkItemClick(userLocation, parkCoordinates)); // Add a listener to call OnParkItemClick
+                        //idk
+                        string placeName = feature.PlaceName;
+                        string[] tokens = placeName.Split(',');
+                        string placeNameWithoutCountry = tokens[0].Trim();
+
+                        parkName.text = placeNameWithoutCountry;
+
+                        Tuple<double, double> data = distanceAndDuration[feature.PlaceName];
+                        double distance1 = data.Item1;
+                        double duration1 = data.Item2;
+
+
+                        double distanceInKilometers = distanceInMeters / 1000.0;
+                        parkDistance.text = $"{distance1:0.00} m";
+
+                        double walkingSpeed = 5.0; // Assume average walking speed of 5 km/h
+                        double timeInHours = distanceInKilometers / walkingSpeed;
+                        int timeInMinutes = Mathf.RoundToInt((float)(timeInHours * 60.0));
+
+                        int durationInMinutes = (int)(duration1 / 60);
+                        int remainingSeconds = (int)(duration1 % 60);
+
+                        //parkTime.text = $"{durationInMinutes} sec";
+                        parkTime.text = $"{durationInMinutes} min {remainingSeconds} sec";
+
+                        parkButton.onClick.AddListener(() => OnParkItemClick(userLocation, parkCoordinates)); // Add a listener to call OnParkItemClick
+                    }
+                });
             }
         }
     }

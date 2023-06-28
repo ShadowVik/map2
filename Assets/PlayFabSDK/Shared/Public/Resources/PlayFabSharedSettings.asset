@@ -15,7 +15,7 @@ MonoBehaviour:
   TitleId: E56A4
   DeveloperSecretKey: 8JMO4EJNRAGE8IEPCHBQWBGF389TDEJMJ74NU3567Y8SYQJIGZ
   ProductionEnvironmentUrl: 
-  RequestType: 0
+  RequestType: 2
   DisableDeviceInfo: 0
   DisableFocusTimeCollection: 0
   RequestTimeout: 2000

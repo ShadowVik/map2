@@ -56,8 +56,15 @@ namespace AWSSDK.Examples
 
         public ImageDisplay displayImage;
 
+
+        public Button button; // Assign the Button in the Inspector
+        public Transform parent; // Assign the parent object in the Inspector
+
         void Start()
         {
+            button.onClick.AddListener(DestroyChildren);
+
+
             UnityInitializer.AttachToGameObject(this.gameObject);
             //100000hour for a missing line
             AWSConfigs.HttpClient = AWSConfigs.HttpClientOption.UnityWebRequest;
@@ -68,6 +75,21 @@ namespace AWSSDK.Examples
             //GetObjectButton.onClick.AddListener(() => { GetObject(); });
             PostImageButton.onClick.AddListener(() => { SaveAndUploadImage(rawImage); });
         }
+        private void DestroyChildren()
+        {
+            GetObjectsListButton.gameObject.SetActive(true);
+            button.gameObject.SetActive(false);
+            foreach (Transform child in parent)
+            {
+                Destroy(child.gameObject);
+            }
+        }
+
+        private void OnDestroy()
+        {
+            button.onClick.RemoveListener(DestroyChildren);
+        }
+
 
         #region private members
 
@@ -261,6 +283,8 @@ namespace AWSSDK.Examples
         /// </summary>
         public void GetObjects()
         {
+            GetObjectsListButton.gameObject.SetActive(false);
+            button.gameObject.SetActive(true);
             ResultText.text = "Fetching all the Objects from " + S3BucketName;
 
             var request = new ListObjectsRequest()

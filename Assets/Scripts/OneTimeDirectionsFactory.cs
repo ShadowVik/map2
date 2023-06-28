@@ -102,6 +102,15 @@ public class OneTimeDirectionsFactory : MonoBehaviour
 
             CreateGameObject(meshData, routeIndex);
             routeIndex++;
+
+            // Get the first route from the response
+            Route route1 = response.Routes[0];
+
+            double distance = route1.Distance;
+            double duration = route1.Duration;
+
+            Debug.Log("Walking Distance: " + distance + " meters");
+            Debug.Log("Walking Time: " + duration + " seconds");
         }
     }
 
