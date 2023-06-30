@@ -1,79 +1,90 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Mapbox.Unity.Map;
+using Mapbox.Utils;
 
 public class CloudController : MonoBehaviour
 {
-    public GameObject cloudPrefab;
-    public GameObject userLocation;
-    public int cloudAmount = 100;
-    public float xRange = 200f;
-    public float yRange = 200f;
-    public float minZ = 20f; // Minimum altitude for clouds
-    public float maxZ = 100f; // Maximum altitude for clouds
-    public float clearSpace = 50f;
-    public float cloudDespawnDistance = 400f; // Distance from camera for cloud despawning
+    [SerializeField]
+    private AbstractMap _map;
 
-    private List<GameObject> clouds;
+    [SerializeField]
+    private Material _cloudMaterial;
 
-    void Start()
+    [SerializeField]
+    private Transform _userLocationMarker;
+
+    [SerializeField]
+    private int _numberOfClouds = 20;
+
+    [SerializeField]
+    private float _radiusInMeters = 100f;
+
+    private List<GameObject> _clouds = new List<GameObject>();
+
+    private void Start()
     {
-        clouds = new List<GameObject>();
         GenerateClouds();
     }
 
-    void Update()
+    private void GenerateClouds()
     {
-        UpdateClouds();
-    }
+        Vector3 userLocation = _userLocationMarker.transform.position;
 
-    void GenerateClouds()
-    {
-        if (cloudPrefab == null || userLocation == null)
+        for (int i = 0; i < _numberOfClouds; i++)
         {
-            Debug.LogError("CloudController: Missing references for cloudPrefab or userLocation.");
-            return;
-        }
-
-        for (int i = 0; i < cloudAmount; i++)
-        {
-            SpawnCloud();
-        }
-    }
-
-    void UpdateClouds()
-    {
-        for (int i = clouds.Count - 1; i >= 0; i--)
-        {
-            if (Vector3.Distance(clouds[i].transform.position, Camera.main.transform.position) > cloudDespawnDistance)
-            {
-                Destroy(clouds[i]);
-                clouds.RemoveAt(i);
-                SpawnCloud();
-            }
-        }
-    }
-
-    void SpawnCloud()
-    {
-        Vector3 position = new Vector3(
-            Random.Range(-xRange, xRange) + Camera.main.transform.position.x,
-            Random.Range(minZ, maxZ),
-            Random.Range(-yRange, yRange) + Camera.main.transform.position.z
-        );
-
-        // Check for clear space around user location
-        while (Vector3.Distance(position, userLocation.transform.position) <= clearSpace)
-        {
-            position = new Vector3(
-                Random.Range(-xRange, xRange) + Camera.main.transform.position.x,
-                Random.Range(minZ, maxZ),
-                Random.Range(-yRange, yRange) + Camera.main.transform.position.z
+            Vector2 randomPointInCircle = Random.insideUnitCircle * _radiusInMeters;
+            Vector3 cloudLocation = new Vector3(
+                userLocation.x + randomPointInCircle.x,
+                userLocation.y,
+                userLocation.z + randomPointInCircle.y
             );
-        }
 
-        GameObject newCloud = Instantiate(cloudPrefab, position, Quaternion.Euler(90f, 0f, 0f));
-        newCloud.transform.parent = transform;
-        clouds.Add(newCloud);
+            GameObject cloudInstance = new GameObject("Cloud");
+            MeshFilter meshFilter = cloudInstance.AddComponent<MeshFilter>();
+            meshFilter.mesh = CreateQuadMesh();
+            MeshRenderer meshRenderer = cloudInstance.AddComponent<MeshRenderer>();
+            meshRenderer.material = _cloudMaterial;
+
+            cloudInstance.transform.position = cloudLocation;
+            cloudInstance.transform.SetParent(transform);
+
+            _clouds.Add(cloudInstance);
+        }
+    }
+
+
+
+    private Mesh CreateQuadMesh()
+    {
+        Mesh mesh = new Mesh();
+
+        Vector3[] vertices = new Vector3[4]
+        {
+            new Vector3(-0.5f, 0, -0.5f),
+            new Vector3(0.5f, 0, -0.5f),
+            new Vector3(-0.5f, 0, 0.5f),
+            new Vector3(0.5f, 0, 0.5f)
+        };
+
+        int[] triangles = new int[6]
+        {
+            0, 1, 2,
+            1, 3, 2
+        };
+
+        Vector2[] uv = new Vector2[4]
+        {
+            new Vector2(0, 0),
+            new Vector2(1, 0),
+            new Vector2(0, 1),
+            new Vector2(1, 1)
+        };
+
+        mesh.vertices = vertices;
+        mesh.triangles = triangles;
+        mesh.uv = uv;
+
+        return mesh;
     }
 }

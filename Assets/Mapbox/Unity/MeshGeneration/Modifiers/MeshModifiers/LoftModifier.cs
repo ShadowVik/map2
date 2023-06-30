@@ -44,9 +44,6 @@ namespace Mapbox.Unity.MeshGeneration.Modifiers
 
 		public override void Run(VectorFeatureUnity feature, MeshData md, UnityTile tile = null)
 		{
-			Debug.Log("Running LoftModifier...");
-			Debug.Log($"Feature Points count: {feature.Points.Count}");
-			
 			if (feature.Points.Count < 1)
 				return;
 

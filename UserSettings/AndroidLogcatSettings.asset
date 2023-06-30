@@ -2,46 +2,88 @@
     "m_SelectedDeviceId": "2d517a51",
     "m_SelectedPackage": {
         "deviceId": "2d517a51",
-        "name": "com.DefaultCompany.map3",
-        "processId": 10392,
+        "name": "com.DefaultCompany.map2",
+        "processId": 26431,
         "exited": false
     },
     "m_SelectedPriority": 0,
     "m_KnownPackagesForSerialization": [
         {
             "deviceId": "2d517a51",
-            "name": "com.miui.home",
-            "processId": 6654,
+            "name": "com.DefaultCompany.map2",
+            "processId": 9569,
+            "exited": true
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 10972,
+            "exited": true
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 11924,
+            "exited": true
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 12653,
+            "exited": true
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 16933,
             "exited": false
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map3",
-            "processId": 2819,
-            "exited": true
+            "name": "com.DefaultCompany.map2",
+            "processId": 18080,
+            "exited": false
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map3",
-            "processId": 4080,
-            "exited": true
+            "name": "com.DefaultCompany.map2",
+            "processId": 18789,
+            "exited": false
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map3",
-            "processId": 9484,
-            "exited": true
+            "name": "com.DefaultCompany.map2",
+            "processId": 19611,
+            "exited": false
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map3",
-            "processId": 10029,
-            "exited": true
+            "name": "com.DefaultCompany.map2",
+            "processId": 20399,
+            "exited": false
         },
         {
             "deviceId": "2d517a51",
-            "name": "com.DefaultCompany.map3",
-            "processId": 10392,
+            "name": "com.DefaultCompany.map2",
+            "processId": 21333,
+            "exited": false
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 23259,
+            "exited": false
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 25656,
+            "exited": false
+        },
+        {
+            "deviceId": "2d517a51",
+            "name": "com.DefaultCompany.map2",
+            "processId": 26431,
             "exited": false
         }
     ],
